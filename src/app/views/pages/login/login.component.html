@@ -18,12 +18,7 @@
                   <span cInputGroupText>
                     <svg cIcon name="cilLockLocked"></svg>
                   </span>
-                  <input
-                    autoComplete="current-password"
-                    cFormControl
-                    placeholder="Password"
-                    type="password"
-                  />
+                  <input autoComplete="current-password" cFormControl placeholder="Password" type="password" />
                 </c-input-group>
                 <c-row>
                   <c-col xs="6">
@@ -40,14 +35,12 @@
               </form>
             </c-card-body>
           </c-card>
-          <c-card [style.minWidth.%]="44" class="text-white bg-primary py-5">
+          <c-card [style.minWidth.%]="44" class="text-white py-5" style="background-color: #024891;">
             <c-card-body class="text-center">
               <div>
                 <h2>Sign up</h2>
-                <p>
-                  Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
-                  tempor incididunt ut labore et dolore magna aliqua.
-                </p>
+                <img src="assets/images/medi-follow.png" alt="Medi-Follow Logo" class="img-fluid my-3"
+                  style="max-width: 250px;" />
                 <button [active]="true" cButton class="mt-3" color="primary" routerLink="/register">
                   Register Now!
                 </button>
